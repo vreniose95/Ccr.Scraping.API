@@ -20,6 +20,6 @@
 		<FileVersion>1.0.0.0</FileVersion>
 	</PropertyGroup>
 	<ItemGroup>
-	  <PackageReference Include="AngleSharp" Version="0.13.0" />
+	  <PackageReference Include="AngleSharp" Version="1.5.0" />
 	</ItemGroup>
 </Project>
